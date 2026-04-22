@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oliver Mtukudzi — A Voice That Will Never Fade</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- ═══ HERO ═══ -->
+  <header class="hero">
+    <p class="hero-eyebrow">A Tribute To </p>
+    <h1>Oliver<br><span>Mtukudzi</span></h1>
+    <p class="hero-dates">22 September 1952 &nbsp;—&nbsp; 23 January 2019</p>
+    <div class="hero-divider"></div>
+    <p class="hero-tagline">A Voice That Will Never Fade</p>
+    <div class="scroll-hint">Scroll</div>
+  </header>
+
+  <!-- ═══ PORTRAIT + INTRO ═══ -->
+  <section class="portrait-section">
+    <div class="portrait-frame reveal">
+      <img src="hero1.jpg" alt="Oliver Mtukudzi with his guitar">
+      <p class="portrait-caption">Tuku &mdash; The Voice of Zimbabwe</p>
+    </div>
+    <div class="portrait-text reveal">
+      <p class="section-label">In Loving Memory</p>
+      <h2>A Storyteller,<br>a <em>Cultural Icon</em></h2>
+      <p>The world lost more than just a musician when Oliver Mtukudzi passed away. We lost a storyteller, a guardian of culture, and a voice of timeless wisdom.</p>
+      <p>Born on 22 September 1952 in Zimbabwe, Oliver Mtukudzi — known affectionately as "Tuku" — carried messages of love, hope, and social awareness that touched millions across generations and continents.</p>
+    </div>
+  </section>
+
+  <div class="gold-rule"></div>
+
+  <!-- ═══ CHAPTERS ═══ -->
+  <section class="chapters">
+    <div class="chapters-header reveal">
+      <p class="section-label" style="justify-content:center">The Life &amp; Legacy</p>
+      <h2>Chapters of a Legend</h2>
+    </div>
+
+    <div class="chapters-grid">
+
+      <div class="chapter-card reveal">
+        <span class="chapter-number">01</span>
+        <h3>Early Life</h3>
+        <p>Born in Zimbabwe, Oliver Mtukudzi discovered his passion for music at a young age. Growing up in a country rich in culture and tradition, he blended these deep influences into a unique sound that would later be known as "Tuku Music." His resonant, husky voice and thoughtful lyrics quickly set him apart, marking the beginning of an extraordinary journey that started in 1977.</p>
+      </div>
+
+      <div class="chapter-card reveal">
+        <span class="chapter-number">02</span>
+        <h3>Career</h3>
+        <p>Over many decades, Oliver Mtukudzi produced dozens of albums and timeless songs. Tracks like <em style="color:var(--gold-lt)">Todii</em>, <em style="color:var(--gold-lt)">Neria</em>, and <em style="color:var(--gold-lt)">Tuku</em> became anthems — not just in Zimbabwe but across Africa and beyond. His music addressed real-life issues: love, loss, health, and social responsibility, making him far more than an entertainer. He was a teacher through song.</p>
+      </div>
+
+      <div class="chapter-card reveal">
+        <span class="chapter-number">03</span>
+        <h3>Impact</h3>
+        <p>What made Oliver Mtukudzi truly special was his ability to connect deeply with people. He used his platform to speak on important issues including HIV/AIDS awareness and family values. His influence shaped Zimbabwean music for generations and inspired countless artists. Even today, his sound continues to echo in the work of younger musicians who look to him as a guiding light.</p>
+      </div>
+
+      <div class="chapter-card reveal">
+        <span class="chapter-number">04</span>
+        <h3>Legacy</h3>
+        <p>Though Oliver Mtukudzi is no longer with us, his legacy lives on through every note he sang and every life he touched. His voice may be silent, but his message continues to speak — reminding us to live with purpose, love deeply, and stay true to who we are. The music of Tuku belongs not to one generation, but to all of humanity.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ MUSIC ═══ -->
+  <div class="gold-rule"></div>
+
+  <section class="music-section">
+    <div class="music-text reveal">
+      <p class="section-label">The Sound of a Legend</p>
+      <h2>Listen to<br><em>His Music</em></h2>
+      <p>Experience the timeless sound of Tuku. From the soulful depth of <em style="color:var(--gold-lt)">Neria</em> to the poignant honesty of <em style="color:var(--gold-lt)">Todii</em>, his songs are an invitation to feel, reflect, and remember.</p>
+      <a href="music.html" class="music-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <span>Open Music App</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="music-visual reveal">
+      <div>
+        <div class="vinyl" title="Hover to spin"></div>
+        <p class="vinyl-hint">Hover to play &nbsp;✦</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ QUOTE ═══ -->
+  <div class="quote-banner reveal">
+    <blockquote>
+      His voice may be silent, but his message continues to speak — reminding us to live with purpose, love deeply, and stay true to who we are.
+    </blockquote>
+    <p class="quote-attr">— In memory of Oliver Mtukudzi</p>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <p>Rest in peace, Tuku. Your music will live forever.</p>
+    <p class="rip">1952 &nbsp;✦&nbsp; 2019</p>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const els = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 100);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
